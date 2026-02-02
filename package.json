@@ -2,6 +2,7 @@
   "main": "dist/main.js",
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13",
+    "@types/ws": "^8.5.13",
     "concurrently": "^9.2.1",
     "electron": "^40.1.0",
     "electron-rebuild": "^3.2.9",
@@ -9,7 +10,8 @@
     "wait-on": "^9.0.3"
   },
   "dependencies": {
-    "better-sqlite3": "^12.6.2"
+    "better-sqlite3": "^12.6.2",
+    "ws": "^8.18.0"
   },
   "scripts": {
     "dev": "concurrently \"npm run dev:react\" \"npm run dev:electron\"",
